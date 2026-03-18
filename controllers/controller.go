@@ -110,7 +110,10 @@ func UpdateStudent(c *gin.Context) {
 		return
 	}
 
-	database.DB.Model(&student).UpdateColumns(student)
+	database.DB.
+		Model(&models.Student{}).
+		Where(&models.Student{CPF: student.CPF}).
+		Updates(student)
 
 	c.JSON(http.StatusOK, student)
 }
