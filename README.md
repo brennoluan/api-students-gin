@@ -2,7 +2,7 @@
 
 API REST para gerenciamento de estudantes construída com Go, Gin Framework e GORM ORM.
 
-> **Curso:** [Go e Gin: criando API REST com simplicidade](https://cursos.alura.com.br/course/go-api-students-gin-simplicidade) — Alura
+> **Curso:** [Go: validações, testes e páginas HTML](https://cursos.alura.com.br/course/go-validacoes-testes-paginas-html) — Alura
 
 ---
 
@@ -10,9 +10,9 @@ API REST para gerenciamento de estudantes construída com Go, Gin Framework e GO
 
 ### Visão Geral
 
-Este projeto é uma API REST simples para CRUD (Create, Read, Update, Delete) de registros de estudantes. Desenvida com Go, utiliza o framework Gin para roteamento HTTP e GORM como ORM para interação com banco de dados PostgreSQL.
+Este projeto é uma API REST simples para CRUD (Create, Read, Update, Delete) de registros de estudantes. Desenvolvida com Go, utiliza o framework Gin para roteamento HTTP e GORM como ORM para interação com banco de dados PostgreSQL. Inclui validações de dados, testes automatizados e páginas HTML.
 
-Projeto desenvolvido como parte do curso **Go e Gin: criando API REST com simplicidade** da plataforma de cursos **Alura**.
+Projeto desenvolvido como parte do curso **Go: validações, testes e páginas HTML** da plataforma de cursos **Alura**.
 
 ### Estrutura do Projeto
 
@@ -177,9 +177,9 @@ As credenciais do banco de dados estão configuradas no arquivo `database/db.go`
 
 ### Overview
 
-This project is a simple REST API for student records CRUD (Create, Read, Update, Delete). Built with Go, it uses the Gin framework for HTTP routing and GORM as ORM for PostgreSQL database interaction.
+This project is a simple REST API for student records CRUD (Create, Read, Update, Delete). Built with Go, it uses the Gin framework for HTTP routing and GORM as ORM for PostgreSQL database interaction. It includes data validations, automated tests, and HTML pages.
 
-This project was developed as part of the course **Go e Gin: criando API REST com simplicidade** from the **Alura** learning platform.
+This project was developed as part of the course **Go: validações, testes e páginas HTML** from the **Alura** learning platform.
 
 ### Project Structure
 
